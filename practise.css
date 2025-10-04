@@ -1,0 +1,29 @@
+.inline p {
+    display: inline;
+    background-color: lightblue;
+}
+
+.block p {
+    display: block;
+    background-color: tomato;
+}
+
+.display-none p {
+    display: none;
+    background-color: yellow;
+}
+
+.container-1{
+    display: flex;
+}
+.container-1 .element-1{
+    width: 100px;
+    height: 100px;
+    background-color: red;
+}
+
+.container-1 .element-2{
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+}
